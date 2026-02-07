@@ -85,6 +85,16 @@ nav a:hover {
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+    animation: float 6s infinite ease-in-out;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
 }
 
 #hero {
@@ -104,6 +114,20 @@ nav a:hover {
     margin-top: 1rem;
 }
 
+.hero-stack{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin-top: 1.5rem;
+}
+
+.hero-stack span{
+    padding: .4rem .8rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(6px);
+}
+
 .hero-description {
     max-width: 600px;
     font-size: 1.2rem;
@@ -121,4 +145,66 @@ nav a:hover {
 .wave{
     max-width: 60px;
     width: 100%;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    letter-spacing: .08rem;
+    opacity: .6;;
+}
+
+.hero-glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(100, 150, 255, 0.35),transparent 70%);
+    z-index: 0;
+    filter:blur(120px);
+}
+
+footer{
+    background-color: var(--card);
+    padding: 3rem 2rem;
+    margin-top: 4rem;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+footer h4{
+    margin-bottom: 1rem;
+}
+
+footer a{
+    display: block;
+    color: var(--text);
+    text-decoration: none;
+    margin-bottom: .5rem;
+}
+
+.footer-grid > div {
+    text-align: center;
+}
+
+.socials a{
+    font-size: 1.4rem;
+    margin-right: .8rem;
+
+}
+.socials a:hover{
+    color: var(--accent);
+}
+
+footer p{
+    text-align: center;
+    margin-top: 2rem;
+    font-size: .9rem;
+    opacity: .7;
 }
