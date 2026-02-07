@@ -1,15 +1,27 @@
-:root {
+/* base color guides setup */
+/* :root {
     --bg: #f9fafb;
     --text:#111827;
     --primary: #5c5d90;
     --secondary: #1c4273;
     --accent: #e78540;
     --card: #5354545f;
+} */
+
+:root {
+    --bg: #021718;
+    --text:#f8fafc;
+    --primary: #f0eee2;
+    --secondary: #e1e1e1;
+    --accent: #e78540;
+    --card: #5354545f;
 }
 
+/* reset default browser styles and set up a consistent box model and font across the site */
 * {
     margin: 0;
     padding: 0;
+    /* by default width does not include padding and border, but with this it does */
     box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -23,13 +35,14 @@ header {
     position: fixed;
     top: 0;
     width: 100%;
-    background-color: var(--primary);
+    background-color: var(--card);
     padding: 1rem;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: white;
+    z-index: 1000;
 }
 
 .logo {
@@ -51,4 +64,61 @@ nav a{
 
 nav a:hover {
     color: var(--accent);
+}
+
+.hero-title {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    font-size: 3.2rem;
+    flex-wrap: wrap;;
+}
+
+.hero-title span{
+    background: linear-gradient(90deg, #ea5b0e, #e78540);
+    background-clip: text;
+    color: transparent;;
+}
+.avatar {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+}
+
+#hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    padding: 2rem;
+    overflow: hidden;
+    color:var(--text);
+}
+
+#hero p{
+    font-size: 1.4rem;
+    margin-top: 1rem;
+}
+
+.hero-description {
+    max-width: 600px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-top: 1rem;
+    letter-spacing: 0.08rem;
+    opacity: 0.9;
+}
+
+.here-content {
+    max-width: 480px;
+    z-index: 1; 
+}
+
+.wave{
+    max-width: 60px;
+    width: 100%;
 }
