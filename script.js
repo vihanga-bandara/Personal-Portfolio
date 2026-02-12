@@ -30,7 +30,66 @@ animateOnScroll(".scroll-animate");
 
 const menuBtn = document.getElementById('menuBtn');
 const nav = document.getElementById('navbar');
-menuBtn.onclick = () => nav.classList.toggle('active');
+
+const isMobileNav = () => window.matchMedia('(max-width: 768px)').matches;
+
+const setNavOpen = (isOpen) => {
+    if (!nav || !menuBtn) return;
+    nav.classList.toggle('active', isOpen);
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+    menuBtn.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+};
+
+const isNavOpen = () => !!nav?.classList.contains('active');
+
+if (menuBtn && nav) {
+    menuBtn.setAttribute('aria-controls', 'navbar');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', 'Open menu');
+
+    menuBtn.addEventListener('click', (e) => {
+        if (!isMobileNav()) return;
+        e.stopPropagation();
+        setNavOpen(!isNavOpen());
+    });
+
+    // Close when clicking a nav link (mobile only)
+    nav.addEventListener('click', (e) => {
+        if (!isMobileNav()) return;
+        const link = e.target?.closest?.('a');
+        if (link) setNavOpen(false);
+    });
+
+    // Close when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!isMobileNav()) return;
+        if (!isNavOpen()) return;
+
+        const target = e.target;
+        const clickedInsideNav = !!target?.closest?.('#navbar');
+        const clickedMenuButton = !!target?.closest?.('#menuBtn');
+        if (!clickedInsideNav && !clickedMenuButton) {
+            setNavOpen(false);
+        }
+    });
+
+    // Close on Escape
+    document.addEventListener('keydown', (e) => {
+        if (!isMobileNav()) return;
+        if (!isNavOpen()) return;
+        if (e.key === 'Escape') {
+            setNavOpen(false);
+            menuBtn.focus?.();
+        }
+    });
+
+    // Ensure state resets when leaving mobile breakpoint
+    window.addEventListener('resize', () => {
+        if (!isMobileNav() && isNavOpen()) {
+            setNavOpen(false);
+        }
+    });
+}
 
 // Hero skills: show top 6, expand on "..."
 const heroStack = document.querySelector('.hero-stack');
