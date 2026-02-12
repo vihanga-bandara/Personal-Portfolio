@@ -188,9 +188,19 @@ header {
 }
 
 .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: .65rem;
     color: var(--text);
     font-size: 1.5rem;
     font-weight: 700;
+    text-decoration: none;
+}
+
+.logo-mark {
+    height: 34px;
+    width: auto;
+    display: block;
 }
 
 nav {

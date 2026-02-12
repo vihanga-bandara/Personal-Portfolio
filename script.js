@@ -1,13 +1,29 @@
 const toggle = document.getElementById('themeToggle');
+const logoMark = document.getElementById('logoMark');
+
+const syncThemeAssets = () => {
+    const isLight = document.body.classList.contains('light');
+
+    if (toggle) {
+        toggle.classList.toggle('fa-moon', isLight);
+        toggle.classList.toggle('fa-sun', !isLight);
+    }
+
+    if (logoMark) {
+        const lightSrc = logoMark.getAttribute('data-logo-light');
+        const darkSrc = logoMark.getAttribute('data-logo-dark');
+        const nextSrc = isLight ? lightSrc : darkSrc;
+        if (nextSrc) logoMark.setAttribute('src', nextSrc);
+    }
+};
+
 toggle.onclick = () => {
     document.body.classList.toggle("light");
 
-    if(document.body.classList.contains("light")){
-       toggle.classList.replace("fa-sun", "fa-moon");
-    } else {
-        toggle.classList.replace("fa-moon", "fa-sun");
-    }
+    syncThemeAssets();
 }
+
+syncThemeAssets();
 
 
 const animateOnScroll = (selector, threshold = 0.3) => {
