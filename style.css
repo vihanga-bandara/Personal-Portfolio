@@ -43,6 +43,9 @@ section {
     max-width: 900px;
     margin: 2rem auto 0;
     padding-left: 4rem;
+}
+
+.expand-section > summary {
     cursor: pointer;
 }
 
@@ -815,7 +818,6 @@ body.light .modal__close {
 }
 
 .project-actions {
-    margin-top: 1.2rem;
     display: flex;
     justify-content: flex-start;
     margin-top: auto;
@@ -914,6 +916,10 @@ body.light .modal__close {
     flex-wrap: wrap;
     gap: .5rem;
     margin-bottom: .9rem;
+}
+
+.podcast-tags:empty {
+    display: none;
 }
 
 .tag {
