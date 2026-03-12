@@ -237,6 +237,14 @@ nav a:hover {
     background-clip: text;
     color: transparent;;
 }
+
+.avatar-wrapper {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .avatar {
     width: 400px;
     height: 400px;
@@ -257,12 +265,13 @@ nav a:hover {
 
 #hero {
     position: relative;
-    min-height: 135vh;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 4rem;
     padding: 2rem;
+    padding-top: 150px;
     overflow: hidden;
     color:var(--text);
 }
@@ -339,6 +348,9 @@ nav a:hover {
     z-index: 0;
     filter:blur(120px);
     pointer-events: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
 .hero-actions {
@@ -1061,11 +1073,29 @@ body.light .tag-muted {
 
 /* Responsive */
 
+@media (max-width: 1200px) {
+    #hero {
+        gap: 3rem;
+    }
+
+    .avatar {
+        width: 350px;
+        height: 350px;
+    }
+}
+
 @media (max-width: 900px) {
     #hero {
         flex-direction: column;
         text-align: center;
-        min-height: 160vh!important;
+        gap: 2rem;
+        min-height: auto;
+        padding: 2rem 1.5rem;
+        padding-top: 140px;
+    }
+
+    .avatar-wrapper {
+        margin-top: 1rem;
     }
 
     .hero-actions {
@@ -1073,8 +1103,38 @@ body.light .tag-muted {
     }
 
     .avatar {
-        width: 150px;
-        height: 150px;
+        width: 280px;
+        height: 280px;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #hero {
+        gap: 1.5rem;
+        padding: 1.5rem 1rem;
+        padding-top: 130px;
+    }
+
+    .avatar {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    #hero p {
+        font-size: 1.1rem;
+    }
+
+    .hero-glow {
+        width: 400px;
+        height: 400px;
     }
 }
 
@@ -1121,18 +1181,19 @@ body.light .tag-muted {
     }
 
     #hero {
-        padding: 1.5rem 1rem;
-        gap: 2rem;
-        min-height: 125vh!important;
+        padding: 1rem;
+        padding-top: 110px;
+        gap: 1.25rem;
+        min-height: auto;
     }
 
     .hero-title {
-        font-size: 2.35rem;
+        font-size: 1.75rem;
         justify-content: center;
     }
 
     #hero p {
-        font-size: 1.1rem;
+        font-size: 1rem;
     }
 
     .hero-stack {
@@ -1177,8 +1238,13 @@ body.light .tag-muted {
     }
 
     .avatar {
-        width: 130px;
-        height: 130px;
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero-glow {
+        width: 300px;
+        height: 300px;
     }
 
     .scroll-nav {
