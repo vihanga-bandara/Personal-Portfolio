@@ -1123,7 +1123,7 @@ body.light .tag-muted {
     #hero {
         padding: 1.5rem 1rem;
         gap: 2rem;
-        min-height: 140vh!important;
+        min-height: 125vh!important;
     }
 
     .hero-title {
