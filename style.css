@@ -257,7 +257,7 @@ nav a:hover {
 
 #hero {
     position: relative;
-    min-height: 100vh;
+    min-height: 135vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1065,6 +1065,7 @@ body.light .tag-muted {
     #hero {
         flex-direction: column;
         text-align: center;
+        min-height: 160vh!important;
     }
 
     .hero-actions {
@@ -1122,6 +1123,7 @@ body.light .tag-muted {
     #hero {
         padding: 1.5rem 1rem;
         gap: 2rem;
+        min-height: 140vh!important;
     }
 
     .hero-title {
