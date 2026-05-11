@@ -1,5 +1,11 @@
 const toggle = document.getElementById('themeToggle');
 const logoMark = document.getElementById('logoMark');
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+const themeStorageKey = 'portfolio-theme';
+const themeColors = {
+    dark: '#071b26',
+    light: '#f4f7fb'
+};
 
 const syncThemeAssets = () => {
     const isLight = document.body.classList.contains('light');
@@ -7,6 +13,8 @@ const syncThemeAssets = () => {
     if (toggle) {
         toggle.classList.toggle('fa-moon', isLight);
         toggle.classList.toggle('fa-sun', !isLight);
+        toggle.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+        toggle.setAttribute('title', isLight ? 'Switch to dark theme' : 'Switch to light theme');
     }
 
     if (logoMark) {
@@ -15,15 +23,41 @@ const syncThemeAssets = () => {
         const nextSrc = isLight ? lightSrc : darkSrc;
         if (nextSrc) logoMark.setAttribute('src', nextSrc);
     }
+
+    if (themeMeta) {
+        themeMeta.setAttribute('content', isLight ? themeColors.light : themeColors.dark);
+    }
 };
 
-toggle.onclick = () => {
-    document.body.classList.toggle("light");
-
+const applyTheme = (theme) => {
+    document.body.classList.toggle('light', theme === 'light');
     syncThemeAssets();
-}
+};
 
-syncThemeAssets();
+const getInitialTheme = () => {
+    try {
+        const savedTheme = window.localStorage.getItem(themeStorageKey);
+        if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
+    } catch (error) {
+        // Ignore localStorage access issues and fall back to the system preference.
+    }
+
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+};
+
+applyTheme(getInitialTheme());
+
+if (toggle) {
+    toggle.addEventListener('click', () => {
+        const nextTheme = document.body.classList.contains('light') ? 'dark' : 'light';
+        applyTheme(nextTheme);
+        try {
+            window.localStorage.setItem(themeStorageKey, nextTheme);
+        } catch (error) {
+            // Ignore localStorage access issues to keep theme switching working.
+        }
+    });
+}
 
 
 const animateOnScroll = (selector, threshold = 0.3) => {
