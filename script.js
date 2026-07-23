@@ -3,8 +3,8 @@ const logoMark = document.getElementById('logoMark');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 const themeStorageKey = 'portfolio-theme';
 const themeColors = {
-    dark: '#071b26',
-    light: '#f4f7fb'
+    dark: '#021718',
+    light: '#f9fafb'
 };
 
 const syncThemeAssets = () => {
