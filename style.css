@@ -1,19 +1,19 @@
 /* base color guides setup */
 :root {
-    --bg: #071b26;
-    --text: #f6f7fb;
-    --primary: #dceaf8;
-    --secondary: #8fd3ff;
-    --accent: #ff9966;
-    --accent-strong: #ff7b54;
-    --card: rgba(15, 33, 48, 0.72);
+    --bg: #021718;
+    --text: #f8fafc;
+    --primary: #f0eee2;
+    --secondary: #e1e1e1;
+    --accent: #e78540;
+    --accent-strong: #ea5b0e;
+    --card: rgba(83, 84, 84, 0.37);
     --surface: rgba(255, 255, 255, 0.08);
     --surface-strong: rgba(255, 255, 255, 0.12);
-    --border: rgba(172, 211, 255, 0.18);
-    --shadow: 0 24px 60px rgba(3, 9, 18, 0.35);
-    --shadow-strong: 0 20px 45px rgba(2, 8, 16, 0.5);
-    --hero-glow-primary: rgba(88, 164, 255, 0.26);
-    --hero-glow-secondary: rgba(255, 153, 102, 0.16);
+    --border: rgba(255, 255, 255, 0.18);
+    --shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+    --shadow-strong: 0 15px 40px rgba(0, 0, 0, 0.3);
+    --hero-glow-primary: rgba(100, 150, 255, 0.26);
+    --hero-glow-secondary: rgba(231, 133, 64, 0.14);
 }
 
 /* reset default browser styles and set up a consistent box model and font across the site */
@@ -33,10 +33,6 @@ html {
 body {
     min-height: 100vh;
     background-color: var(--bg);
-    background-image:
-        radial-gradient(circle at top left, var(--hero-glow-primary), transparent 32%),
-        radial-gradient(circle at 85% 15%, var(--hero-glow-secondary), transparent 24%),
-        linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0));
     color: var(--text);
 }
 
@@ -89,20 +85,20 @@ section {
 }
 
 body.light{
-    --bg: #f4f7fb;
-    --text: #142032;
-    --primary: #20324d;
-    --secondary: #1f5f8b;
-    --accent: #ff8f66;
-    --accent-strong: #f47443;
-    --card: rgba(255, 255, 255, 0.76);
-    --surface: rgba(20, 32, 50, 0.05);
-    --surface-strong: rgba(20, 32, 50, 0.08);
-    --border: rgba(31, 95, 139, 0.14);
-    --shadow: 0 24px 60px rgba(30, 64, 109, 0.12);
-    --shadow-strong: 0 18px 42px rgba(30, 64, 109, 0.16);
-    --hero-glow-primary: rgba(108, 162, 255, 0.18);
-    --hero-glow-secondary: rgba(255, 143, 102, 0.14);
+    --bg: #f9fafb;
+    --text: #111827;
+    --primary: #5c5d90;
+    --secondary: #1c4273;
+    --accent: #e78540;
+    --accent-strong: #ea5b0e;
+    --card: rgba(255, 255, 255, 0.38);
+    --surface: rgba(0, 0, 0, 0.04);
+    --surface-strong: rgba(0, 0, 0, 0.07);
+    --border: rgba(0, 0, 0, 0.16);
+    --shadow: 0 14px 36px rgba(17, 24, 39, 0.12);
+    --shadow-strong: 0 15px 40px rgba(17, 24, 39, 0.16);
+    --hero-glow-primary: rgba(100, 150, 255, 0.18);
+    --hero-glow-secondary: rgba(231, 133, 64, 0.12);
 }
 
 /* Scroll Navigation (global) */
@@ -272,7 +268,7 @@ nav a:hover {
 }
 
 .hero-title span{
-    background: linear-gradient(90deg, var(--accent-strong), var(--secondary));
+    background: linear-gradient(90deg, var(--accent-strong), var(--accent));
     background-clip: text;
     color: transparent;;
 }
