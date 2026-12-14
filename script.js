@@ -1,6 +1,7 @@
 const toggle = document.getElementById('themeToggle');
 const logoMark = document.getElementById('logoMark');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
+const colorSchemeMeta = document.querySelector('meta[name="color-scheme"]');
 const themeStorageKey = 'portfolio-theme';
 const themeColors = {
     dark: '#021718',
@@ -26,6 +27,10 @@ const syncThemeAssets = () => {
 
     if (themeMeta) {
         themeMeta.setAttribute('content', isLight ? themeColors.light : themeColors.dark);
+    }
+
+    if (colorSchemeMeta) {
+        colorSchemeMeta.setAttribute('content', isLight ? 'light' : 'dark');
     }
 };
 
