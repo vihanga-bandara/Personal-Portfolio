@@ -1,0 +1,42 @@
+# Vihanga Bandara
+
+> Software Engineer at AVTECH Sweden in Stockholm, building flight optimization products for airlines with Python services and APIs on AWS. Previously at Compello, Parkly, IFS and OUS.
+
+This is the personal portfolio of Vihanga Bandara. It lists his roles, his education and the tech podcasts he took part in.
+
+### Current role
+
+Software Engineer at AVTECH Sweden. In his words:
+
+- Building solutions for AVTECH's flight optimization products for airlines.
+- Design, build and deploy Python services and APIs on AWS.
+- Develop features that work with live flight data, such as flight plans, aircraft datalink messages and airspace geometry.
+- Take features from requirements and technical design through to stories, implementation and release.
+- Help to build and maintain the cloud migration and setup for our services with Docker, Terraform and CI/CD pipelines and other technologies.
+- Help shape the team's engineering practices through API guidelines, code reviews, documentation, workshops and other initiatives within the company.
+- Work with airlines and air traffic control on testing, demos and technical documentation.
+- Build AI-assisted development workflows for the full SDLC (requirements, design, implementation, testing).
+
+### Earlier roles
+
+- Software Engineer at Compello
+- Software Engineer at Parkly, as its founding engineer
+- Academic Tutor, part-time, at the Open University of Sri Lanka (OUS)
+- Software Engineering Intern at IFS
+
+### Education
+
+- Master of Science in Computer & Systems Science, Stockholm University (DSV), Sweden, 2025 to 2027
+- Bachelor of Engineering (Hons) in Software Engineering, University of Westminster, UK, First Class
+- Cambridge A/L, Lyceum International School, Sri Lanka
+
+## Profiles
+
+- [Portfolio](https://www.vihangabandara.com/): career timeline, education and podcasts
+- [LinkedIn](https://www.linkedin.com/in/vihanga-bandara/): full work history
+- [GitHub](https://github.com/vihanga-bandara): code and projects
+
+## Podcasts
+
+- [Tea N Tech](https://open.spotify.com/show/0lNxSr4dCGhhoC5pLV6Jej): an internal tech podcast series about teams, projects and stacks
+- [Beyond Tech](https://open.spotify.com/show/4X0PbgcMETEjCQw0oiBEwq): a show about career growth, communication and the human side of building software

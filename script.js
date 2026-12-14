@@ -1,6 +1,7 @@
 const toggle = document.getElementById('themeToggle');
 const logoMark = document.getElementById('logoMark');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
+const colorSchemeMeta = document.querySelector('meta[name="color-scheme"]');
 const themeStorageKey = 'portfolio-theme';
 const themeColors = {
     dark: '#021718',
@@ -27,6 +28,10 @@ const syncThemeAssets = () => {
     if (themeMeta) {
         themeMeta.setAttribute('content', isLight ? themeColors.light : themeColors.dark);
     }
+
+    if (colorSchemeMeta) {
+        colorSchemeMeta.setAttribute('content', isLight ? 'light' : 'dark');
+    }
 };
 
 const applyTheme = (theme) => {
@@ -39,10 +44,10 @@ const getInitialTheme = () => {
         const savedTheme = window.localStorage.getItem(themeStorageKey);
         if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
     } catch (error) {
-        // Ignore localStorage access issues and fall back to the system preference.
+        // Ignore localStorage access issues and fall back to the light theme.
     }
 
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    return 'light';
 };
 
 applyTheme(getInitialTheme());

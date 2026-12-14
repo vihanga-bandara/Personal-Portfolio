@@ -8,10 +8,10 @@
     <meta name="author" content="Vihanga Bandara">
     <link rel="canonical" href="https://www.vihangabandara.com/">
     <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-    <meta name="color-scheme" content="dark light">
-    <meta name="theme-color" content="#021718">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f9fafb">
     <meta name="description"
-        content="Vihanga Bandara is a Software Engineer at AVTECH Sweden, previously at Compello, Parkly, IFS, and OUS, building AI-assisted cloud software with .NET, Azure, GitHub Copilot, and Claude from Stockholm, Sweden.">
+        content="Vihanga Bandara is a Software Engineer at AVTECH Sweden in Stockholm, building flight optimization products for airlines with Python and AWS. Previously at Compello, Parkly, IFS and OUS.">
     <meta name="robots" content="index, follow">
 
     <meta property="og:type" content="website">
@@ -19,16 +19,20 @@
     <meta property="og:site_name" content="Vihanga Bandara Portfolio">
     <meta property="og:title" content="Vihanga Bandara | Software Engineer at AVTECH Sweden">
     <meta property="og:description"
-        content="Software Engineer at AVTECH Sweden with previous experience across Compello, Parkly, IFS, and OUS, focused on AI-assisted engineering, cloud platforms, and modern product delivery.">
-    <meta property="og:image" content="https://vihangabandara.com/images/vihanga-bandara-software-engineer.png">
-    <meta property="og:image:alt" content="Portrait of Vihanga Bandara">
+        content="Software Engineer at AVTECH Sweden, building flight optimization products for airlines with Python and AWS, and AI-assisted development workflows. Previously at Compello, Parkly, IFS and OUS.">
+    <meta property="og:image" content="https://www.vihangabandara.com/images/share-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Vihanga Bandara, Software Engineer at AVTECH Sweden">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Vihanga Bandara | Software Engineer at AVTECH Sweden">
     <meta name="twitter:description"
-        content="Explore Vihanga Bandara's portfolio covering AI-assisted software engineering, cloud architecture, podcasts, and previous roles across AVTECH Sweden, Compello, Parkly, IFS, and OUS.">
-    <meta name="twitter:image" content="https://vihangabandara.com/images/vihanga-bandara-software-engineer.png">
+        content="Software Engineer at AVTECH Sweden, building flight optimization products for airlines with Python and AWS, and AI-assisted development workflows. Previously at Compello, Parkly, IFS and OUS.">
+    <meta name="twitter:image" content="https://www.vihangabandara.com/images/share-card.jpg">
+    <meta name="twitter:image:alt" content="Vihanga Bandara, Software Engineer at AVTECH Sweden">
 
 
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 
@@ -39,14 +43,22 @@
   "mainEntity": {
     "@type": "Person",
     "name": "Vihanga Bandara",
-    "jobTitle": "Software Engineer at AVTECH Sweden",
-    "description": "Software Engineer at AVTECH Sweden with previous experience at Compello, Parkly, IFS, and OUS, specializing in AI-assisted product engineering, .NET, Azure, and cloud architecture.",
-    "image": "https://vihangabandara.com/images/vihanga-bandara-software-engineer.png",
+    "jobTitle": "Software Engineer",
+    "description": "Software Engineer at AVTECH Sweden, building flight optimization products for airlines with Python services and APIs on AWS. Previously at Compello, Parkly, IFS and OUS.",
+    "image": "https://www.vihangabandara.com/images/vihanga-bandara-software-engineer.webp",
     "url": "https://www.vihangabandara.com",
     "email": "mailto:vihangab96@gmail.com",
     "worksFor": {
       "@type": "Organization",
       "name": "AVTECH Sweden"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Westminster"
+    },
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Stockholm University"
     },
     "address": {
       "@type": "PostalAddress",
@@ -70,20 +82,24 @@
       "Cloud Architecture",
       "Microservices",
       "CI/CD",
-      "Terraform"
+      "Terraform",
+      "Python",
+      "AWS",
+      "Docker",
+      "Flight optimization"
     ]
   }
 }
 </script>
 </head>
 
-<body>
+<body class="light">
     <header>
         <a class="logo" href="#hero" aria-label="Home">
             <img
                 id="logoMark"
                 class="logo-mark"
-                src="vb-logo-dark.svg"
+                src="vb-logo-light.svg"
                 data-logo-dark="vb-logo-dark.svg"
                 data-logo-light="vb-logo-light.svg"
                 alt="VB" />
@@ -95,7 +111,7 @@
             <a href="#podcasts">Podcasts</a>
         </nav>
         <div class="header-actions">
-            <button id="themeToggle" class="icon-button fa-solid fa-sun" type="button" aria-label="Switch to light theme"
+            <button id="themeToggle" class="icon-button fa-solid fa-moon" type="button" aria-label="Switch to dark theme"
                 title="Switch theme"></button>
             <button id="menuBtn" class="icon-button fa-solid fa-bars menu-btn" type="button" aria-label="Open menu"></button>
         </div>
@@ -104,17 +120,16 @@
         <section id="hero">
             <div class="hero-glow"></div>
             <div class="avatar-wrapper">
-                <img src="images/vihanga-bandara-software-engineer.png" alt="Vihanga's Avatar" class="avatar" />
+                <img src="images/vihanga-bandara-software-engineer.webp" alt="Portrait of Vihanga Bandara" class="avatar" width="400" height="400" fetchpriority="high" />
             </div>
 
             <div class="hero-content">
                 <span class="hero-eyebrow">Software Engineer @ AVTECH Sweden</span>
                 <h1 class="hero-title">Hi, I'm
                     <span>Vihanga</span>
-                    <img src="wavinghand.gif" alt="Waving Hand" class="wave" />
+                    <img src="images/wavinghand.webp" alt="" class="wave" width="120" height="116" />
                 </h1>
                 <p class="hero-description">Engineer with an AI-first mindset, building reliable products with modern cloud technologies, strong engineering discipline, and thoughtful AI-assisted workflows.</p>
-                <p class="hero-note">Currently at AVTECH Sweden • previously at Compello, Parkly, IFS, and OUS • working with GitHub Copilot, Claude, and agentic development practices.</p>
                 <div class="hero-stack">
                     <span class="stack-item">.NET</span>
                     <span class="stack-item">C#</span>
@@ -188,7 +203,7 @@
                 <div class="timeline-item scroll-animate">
                     <div class="timeline-content">
                         <h3>Software Engineer @ AVTECH Sweden</h3>
-                        <p>Developing software which meets real-world aviation challenges</p>
+                        <p>Building solutions for AVTECH's flight optimization products for airlines.</p>
                         <div class="timeline-tech-stack" aria-label="Tech used">
                             <span class="stack-item">AWS</span>
                             <span class="stack-item">Python</span>
@@ -196,6 +211,7 @@
                             <span class="stack-item">Docker</span>
                             <span class="stack-item">RabbitMQ</span>
                             <span class="stack-item">Terraform</span>
+                            <span class="stack-item">CI/CD</span>
                         </div>
                     </div>
                 </div>
@@ -277,6 +293,44 @@
                 <div class="expand-content">
                     <h3 class="expand-heading">Work Experience</h3>
                     <div class="experience-list">
+                        <article class="experience-card">
+                            <div class="experience-header">
+                                <div>
+                                    <h3>AVTECH Sweden</h3>
+                                    <p class="experience-role">Software Engineer</p>
+                                </div>
+                            </div>
+
+                            <ul class="experience-summary">
+                                <li>Building solutions for AVTECH's flight optimization products for airlines.</li>
+                                <li>Design, build and deploy Python services and APIs on AWS.</li>
+                                <li>Develop features that work with live flight data, such as flight plans, aircraft
+                                    datalink messages and airspace geometry.</li>
+                                <li>Build AI-assisted development workflows for the full SDLC (requirements, design,
+                                    implementation, testing).</li>
+                            </ul>
+
+                            <details class="experience-details">
+                                <summary>Show full responsibilities</summary>
+                                <ul>
+                                    <li>Building solutions for AVTECH's flight optimization products for airlines.</li>
+                                    <li>Design, build and deploy Python services and APIs on AWS.</li>
+                                    <li>Develop features that work with live flight data, such as flight plans, aircraft
+                                        datalink messages and airspace geometry.</li>
+                                    <li>Take features from requirements and technical design through to stories,
+                                        implementation and release.</li>
+                                    <li>Help to build and maintain the cloud migration and setup for our services with
+                                        Docker, Terraform and CI/CD pipelines and other technologies.</li>
+                                    <li>Help shape the team's engineering practices through API guidelines, code reviews,
+                                        documentation, workshops and other initiatives within the company.</li>
+                                    <li>Work with airlines and air traffic control on testing, demos and technical
+                                        documentation.</li>
+                                    <li>Build AI-assisted development workflows for the full SDLC (requirements, design,
+                                        implementation, testing).</li>
+                                </ul>
+                            </details>
+                        </article>
+
                         <article class="experience-card">
                             <div class="experience-header">
                                 <div>
@@ -471,7 +525,6 @@
                 <article class="episode-card">
                     <h4>Beyond Tech — Episode 4: The Road Beyond Software Engineering Duties</h4>
                     <p class="episode-meta">
-                        <span class="tag tag-featured">Featured</span>
                         <span class="tag">Host</span>
                         <span class="tag tag-muted">Beyond Tech</span>
                     </p>
@@ -497,7 +550,6 @@
                 <article class="episode-card">
                     <h4>Beyond Tech — Episode 3: What Does It Feel Like to Be a Software Developer</h4>
                     <p class="episode-meta">
-                        <span class="tag tag-featured">Featured</span>
                         <span class="tag">Host</span>
                         <span class="tag tag-muted">Beyond Tech</span>
                     </p>
@@ -523,7 +575,6 @@
                 <article class="episode-card">
                     <h4>Beyond Tech — Episode 2: Is a QA Engineer a Troublemaker or Troubleshooter</h4>
                     <p class="episode-meta">
-                        <span class="tag tag-featured">Featured</span>
                         <span class="tag">Host</span>
                         <span class="tag tag-muted">Beyond Tech</span>
                     </p>
@@ -549,7 +600,6 @@
                 <article class="episode-card">
                     <h4>Beyond Tech — Episode 1: The Rise of a Developer in Software Security</h4>
                     <p class="episode-meta">
-                        <span class="tag tag-featured">Featured</span>
                         <span class="tag">Host</span>
                         <span class="tag tag-muted">Beyond Tech</span>
                     </p>
@@ -575,7 +625,6 @@
                 <article class="episode-card">
                     <h4>Tea N Tech — Season 10 Episode 3: Queues in Azure for Server Processing</h4>
                     <p class="episode-meta">
-                        <span class="tag tag-featured">Featured</span>
                         <span class="tag">Speaker</span>
                         <span class="tag tag-muted">Tea N Tech</span>
                     </p>
@@ -600,7 +649,6 @@
                 <article class="episode-card">
                     <h4>Tea N Tech — Season 7 Episode 5: Introduction to Storybook for React</h4>
                     <p class="episode-meta">
-                        <span class="tag tag-featured">Featured</span>
                         <span class="tag">Host</span>
                         <span class="tag tag-muted">Tea N Tech</span>
                     </p>
@@ -625,7 +673,6 @@
                 <article class="episode-card">
                     <h4>Tea N Tech — Season 4 Episode 1: Introduction to Microsoft Azure</h4>
                     <p class="episode-meta">
-                        <span class="tag tag-featured">Featured</span>
                         <span class="tag">Host</span>
                         <span class="tag tag-muted">Tea N Tech</span>
                     </p>
@@ -704,14 +751,14 @@
             <div>
                 <h4>Socials</h4>
                 <div class="socials">
-                    <a href="https://www.linkedin.com/in/vihanga-bandara/" class="fa-brands fa-linkedin"></a>
+                    <a href="https://www.linkedin.com/in/vihanga-bandara/" class="fa-brands fa-linkedin" aria-label="LinkedIn"></a>
                     <a href="https://github.com/vihanga-bandara" target="_blank" rel="noopener noreferrer"
-                        class="fa-brands fa-github"></a>
+                        class="fa-brands fa-github" aria-label="GitHub"></a>
                 </div>
             </div>
 
-            <p>© 2026 Vihanga. All rights reserved. </p>
         </div>
+        <p>© 2026 Vihanga. All rights reserved. </p>
     </footer>
 
     <div class="modal" id="privacyModal" aria-hidden="true">

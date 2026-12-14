@@ -1,3 +1,11 @@
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('fonts/inter-latin.woff2') format('woff2');
+}
+
 /* base color guides setup */
 :root {
     --bg: #021718;
@@ -6,6 +14,8 @@
     --secondary: #e1e1e1;
     --accent: #e78540;
     --accent-strong: #ea5b0e;
+    --accent-soft: rgba(231, 133, 64, 0.1);
+    --muted: #94a3b8;
     --card: rgba(83, 84, 84, 0.37);
     --surface: rgba(255, 255, 255, 0.08);
     --surface-strong: rgba(255, 255, 255, 0.12);
@@ -22,7 +32,7 @@
     padding: 0;
     /* by default width does not include padding and border, but with this it does */
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 html {
@@ -46,6 +56,10 @@ body.modal-open {
 
 section {
     scroll-margin-top: 110px;
+}
+
+section h2 {
+    letter-spacing: -0.02em;
 }
 
 .expand-section {
@@ -87,26 +101,27 @@ section {
 body.light{
     --bg: #f9fafb;
     --text: #111827;
-    --primary: #5c5d90;
-    --secondary: #1c4273;
-    --accent: #e78540;
-    --accent-strong: #ea5b0e;
-    --card: rgba(255, 255, 255, 0.38);
+    --primary: #111827;
+    --secondary: #111827;
+    --accent: #c2410c;
+    --accent-strong: #ea580c;
+    --accent-soft: rgba(234, 88, 12, 0.1);
+    --muted: #4b5563;
+    --card: #ffffff;
     --surface: rgba(0, 0, 0, 0.04);
     --surface-strong: rgba(0, 0, 0, 0.07);
-    --border: rgba(0, 0, 0, 0.16);
-    --shadow: 0 14px 36px rgba(17, 24, 39, 0.12);
-    --shadow-strong: 0 15px 40px rgba(17, 24, 39, 0.16);
-    --hero-glow-primary: rgba(100, 150, 255, 0.18);
+    --border: rgba(17, 24, 39, 0.1);
+    --shadow: 0 1px 2px rgba(17, 24, 39, 0.05), 0 6px 20px rgba(17, 24, 39, 0.05);
+    --shadow-strong: 0 12px 32px rgba(17, 24, 39, 0.1);
+    --hero-glow-primary: transparent;
     --hero-glow-secondary: rgba(231, 133, 64, 0.12);
 }
 
 /* Scroll Navigation (global) */
 .scroll-nav {
     position: fixed;
-    left: 50%;
+    right: 24px;
     bottom: 18px;
-    transform: translateX(-50%);
     z-index: 999;
 
     display: inline-flex;
@@ -130,7 +145,7 @@ body.light{
 
 .scroll-nav:hover {
     opacity: 1;
-    transform: translateX(-50%) translateY(-2px);
+    transform: translateY(-2px);
     background: var(--surface-strong);
 }
 
@@ -263,14 +278,13 @@ nav a:hover {
     display: flex;
     align-items: center;
     gap: .7rem;
-    font-size: 3.2rem;
+    font-size: 3.5rem;
+    letter-spacing: -0.03em;
     flex-wrap: wrap;;
 }
 
 .hero-title span{
-    background: linear-gradient(90deg, var(--accent-strong), var(--accent));
-    background-clip: text;
-    color: transparent;;
+    color: var(--accent-strong);
 }
 
 .avatar-wrapper {
@@ -312,7 +326,6 @@ nav a:hover {
 }
 
 #hero p{
-    font-size: 1.4rem;
     margin-top: 1rem;
 }
 
@@ -351,19 +364,9 @@ nav a:hover {
 
 .hero-description {
     max-width: 600px;
-    font-size: 1.2rem;
+    font-size: 1.25rem;
     line-height: 1.6;
     margin-top: 1rem;
-    letter-spacing: 0.08rem;
-    opacity: 0.9;
-}
-
-.hero-note {
-    max-width: 620px;
-    font-size: 1rem;
-    line-height: 1.7;
-    color: var(--primary);
-    opacity: .84;
 }
 
 .hero-content {
@@ -374,15 +377,17 @@ nav a:hover {
 .wave{
     max-width: 60px;
     width: 100%;
+    height: auto;
 }
 
 .hero-eyebrow {
     display: inline-block;
     margin-bottom: 1rem;
+    font-size: .8125rem;
     font-weight: 600;
-    letter-spacing: .08rem;
-    color: var(--secondary);
-    opacity: .9;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
 }
 
 .hero-glow {
@@ -423,9 +428,8 @@ nav a:hover {
 }
 
 .btn.primary {
-    background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+    background: var(--accent-strong);
     color: #0f172a;
-    box-shadow: 0 16px 35px rgba(244, 116, 67, 0.22);
 }
 
 .btn.secondary {
@@ -656,7 +660,6 @@ body.light .modal__dialog {
     text-align: center;
     font-size: 2rem;
     color: var(--primary);
-    margin-top: 3rem;
     margin-bottom: 2rem;
 }
 
@@ -665,7 +668,7 @@ body.light .modal__dialog {
     max-width: 900px;
     margin: auto;
     padding-left: 2rem;
-    border-left: 3px solid var(--secondary);
+    border-left: 2px solid var(--border);
 }
 
 .timeline-item {
@@ -697,7 +700,7 @@ body.light .modal__dialog {
 }  
 
 .timeline-content p {
-    font-size: 0.9rem;
+    font-size: .9375rem;
     margin-bottom: .5rem;
     opacity: .7;
 }
@@ -715,7 +718,7 @@ body.light .modal__dialog {
     align-items: center;
     padding: .2rem .55rem;
     border-radius: 999px;
-    font-size: .72rem;
+    font-size: .8125rem;
     line-height: 1.1;
     letter-spacing: .02rem;
     opacity: .9;
@@ -735,8 +738,7 @@ body.light .modal__dialog {
     text-align: center;
     font-size: 2rem;
     color: var(--primary);
-    margin-top: 3rem;
-    margin-bottom: .75rem;
+    margin-bottom: 2rem;
 }
 
 .experience-list {
@@ -810,10 +812,11 @@ body.light .modal__dialog {
 .timeline-tech-used {
     display: inline-block;
     font-size: .8rem;
-    background: var(--accent);
+    font-weight: 600;
+    background: var(--accent-soft);
     padding: .3rem .5rem;
     border-radius: 10px;
-    color: white;
+    color: var(--accent);
     margin-top: .50rem;
 }
 
@@ -915,7 +918,6 @@ body.light .modal__dialog {
     text-align: center;
     font-size: 2rem;
     color: var(--primary);
-    margin-top: 3rem;
     margin-bottom: .75rem;
 }
 
@@ -998,15 +1000,12 @@ body.light .modal__dialog {
     align-items: center;
     gap: .35rem;
     font-size: .8rem;
-    background: var(--accent);
+    font-weight: 600;
+    background: var(--accent-soft);
     padding: .3rem .7rem;
     border-radius: 999px;
-    color: white;
+    color: var(--accent);
     white-space: nowrap;
-}
-
-.tag-featured {
-    background: linear-gradient(90deg, var(--accent-strong), var(--accent));
 }
 
 .tag-muted {
@@ -1050,12 +1049,15 @@ body.light .modal__dialog {
 .episodes-grid {
     max-width: 1100px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1.5rem;
 }
 
 .episode-card {
+    flex: 1 1 300px;
+    max-width: 350px;
     background: var(--card);
     padding: 1.25rem 1.5rem;
     border-radius: 12px;
@@ -1264,14 +1266,7 @@ body.light .modal__dialog {
         padding: 4.25rem 1rem;
     }
 
-    #journey h2,
-    #projects h2,
-    #podcasts h2 {
-        margin-top: 2rem;
-    }
-
     .projects-grid,
-    .episodes-grid,
     .podcast-shows,
     .podcast-stats {
         grid-template-columns: 1fr;
@@ -1287,6 +1282,11 @@ body.light .modal__dialog {
     .avatar {
         width: 150px;
         height: 150px;
+    }
+
+    .timeline,
+    .timeline-item {
+        padding-left: 1rem;
     }
 
     .hero-glow {
