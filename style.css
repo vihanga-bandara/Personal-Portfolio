@@ -120,9 +120,8 @@ body.light{
 /* Scroll Navigation (global) */
 .scroll-nav {
     position: fixed;
-    left: 50%;
+    right: 24px;
     bottom: 18px;
-    transform: translateX(-50%);
     z-index: 999;
 
     display: inline-flex;
@@ -146,7 +145,7 @@ body.light{
 
 .scroll-nav:hover {
     opacity: 1;
-    transform: translateX(-50%) translateY(-2px);
+    transform: translateY(-2px);
     background: var(--surface-strong);
 }
 
@@ -368,13 +367,6 @@ nav a:hover {
     font-size: 1.25rem;
     line-height: 1.6;
     margin-top: 1rem;
-}
-
-.hero-note {
-    max-width: 620px;
-    font-size: 1.0625rem;
-    line-height: 1.7;
-    color: var(--muted);
 }
 
 .hero-content {
@@ -667,7 +659,6 @@ body.light .modal__dialog {
     text-align: center;
     font-size: 2rem;
     color: var(--primary);
-    margin-top: 3rem;
     margin-bottom: 2rem;
 }
 
@@ -746,8 +737,7 @@ body.light .modal__dialog {
     text-align: center;
     font-size: 2rem;
     color: var(--primary);
-    margin-top: 3rem;
-    margin-bottom: .75rem;
+    margin-bottom: 2rem;
 }
 
 .experience-list {
@@ -927,7 +917,6 @@ body.light .modal__dialog {
     text-align: center;
     font-size: 2rem;
     color: var(--primary);
-    margin-top: 3rem;
     margin-bottom: .75rem;
 }
 
@@ -1059,12 +1048,15 @@ body.light .modal__dialog {
 .episodes-grid {
     max-width: 1100px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1.5rem;
 }
 
 .episode-card {
+    flex: 1 1 300px;
+    max-width: 350px;
     background: var(--card);
     padding: 1.25rem 1.5rem;
     border-radius: 12px;
@@ -1273,14 +1265,7 @@ body.light .modal__dialog {
         padding: 4.25rem 1rem;
     }
 
-    #journey h2,
-    #projects h2,
-    #podcasts h2 {
-        margin-top: 2rem;
-    }
-
     .projects-grid,
-    .episodes-grid,
     .podcast-shows,
     .podcast-stats {
         grid-template-columns: 1fr;
@@ -1296,6 +1281,11 @@ body.light .modal__dialog {
     .avatar {
         width: 150px;
         height: 150px;
+    }
+
+    .timeline,
+    .timeline-item {
+        padding-left: 1rem;
     }
 
     .hero-glow {
