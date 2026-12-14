@@ -8,8 +8,8 @@
     <meta name="author" content="Vihanga Bandara">
     <link rel="canonical" href="https://www.vihangabandara.com/">
     <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-    <meta name="color-scheme" content="dark light">
-    <meta name="theme-color" content="#021718">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f9fafb">
     <meta name="description"
         content="Vihanga Bandara is a Software Engineer at AVTECH Sweden, previously at Compello, Parkly, IFS, and OUS, building AI-assisted cloud software with .NET, Azure, GitHub Copilot, and Claude from Stockholm, Sweden.">
     <meta name="robots" content="index, follow">
@@ -29,6 +29,7 @@
     <meta name="twitter:image" content="https://vihangabandara.com/images/vihanga-bandara-software-engineer.png">
 
 
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 
@@ -77,13 +78,13 @@
 </script>
 </head>
 
-<body>
+<body class="light">
     <header>
         <a class="logo" href="#hero" aria-label="Home">
             <img
                 id="logoMark"
                 class="logo-mark"
-                src="vb-logo-dark.svg"
+                src="vb-logo-light.svg"
                 data-logo-dark="vb-logo-dark.svg"
                 data-logo-light="vb-logo-light.svg"
                 alt="VB" />
@@ -95,7 +96,7 @@
             <a href="#podcasts">Podcasts</a>
         </nav>
         <div class="header-actions">
-            <button id="themeToggle" class="icon-button fa-solid fa-sun" type="button" aria-label="Switch to light theme"
+            <button id="themeToggle" class="icon-button fa-solid fa-moon" type="button" aria-label="Switch to dark theme"
                 title="Switch theme"></button>
             <button id="menuBtn" class="icon-button fa-solid fa-bars menu-btn" type="button" aria-label="Open menu"></button>
         </div>

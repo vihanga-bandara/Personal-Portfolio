@@ -39,10 +39,10 @@ const getInitialTheme = () => {
         const savedTheme = window.localStorage.getItem(themeStorageKey);
         if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
     } catch (error) {
-        // Ignore localStorage access issues and fall back to the system preference.
+        // Ignore localStorage access issues and fall back to the light theme.
     }
 
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    return 'light';
 };
 
 applyTheme(getInitialTheme());
